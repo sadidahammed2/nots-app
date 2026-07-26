@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "670085292908",
+    "project_id": "notes-719b6",
+    "storage_bucket": "notes-719b6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670085292908:android:959e22594f5c8582d88949",
+        "android_client_info": {
+          "package_name": "com.sadidnote.notes"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "670085292908-jgpa2nvdkruccb0bl8fvjf1r1k4ejmb1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sadidnote.notes",
+            "certificate_hash": "c4612f481c6fa7682d3c85a89688667612913e5f"
+          }
+        },
+        {
+          "client_id": "670085292908-h3g7o8peu56slkrluud97clk0086sfs7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsRYk0kt3F8A7irrgyzNwn2ln5tD6idv8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "670085292908-h3g7o8peu56slkrluud97clk0086sfs7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

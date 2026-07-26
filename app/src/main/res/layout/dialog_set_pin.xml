@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#1E293B">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Secure Setup"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/pinInput"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:hint="Enter 4-digit PIN"
+        android:textColorHint="#64748B"
+        android:textColor="#FFFFFF"
+        android:inputType="numberPassword"
+        android:maxLength="4"
+        android:backgroundTint="#3B82F6"
+        android:paddingHorizontal="12dp" />
+
+    <EditText
+        android:id="@+id/confirmPinInput"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginTop="12dp"
+        android:hint="Confirm PIN"
+        android:textColorHint="#64748B"
+        android:textColor="#FFFFFF"
+        android:inputType="numberPassword"
+        android:maxLength="4"
+        android:backgroundTint="#3B82F6"
+        android:paddingHorizontal="12dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="This PIN will be used to access your hidden vault."
+        android:textColor="#94A3B8"
+        android:textSize="12sp"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>
